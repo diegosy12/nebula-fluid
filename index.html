@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEBULA — WebGL Fluid Playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fluid"></canvas>
+
+  <header class="brand">
+    <div class="brand-mark">◈</div>
+    <div>
+      <h1>NEBULA<span>.fluid</span></h1>
+      <p>Real-time GPGPU fluid · WebGL2 · Navier–Stokes</p>
+    </div>
+  </header>
+
+  <div id="fps" class="fps">-- fps</div>
+
+  <nav class="toolbar" id="toolbar">
+    <button id="btn-burst" title="Explosión de color (Espacio)">Burst</button>
+    <button id="btn-palette" title="Cambiar paleta (P)">
+      <span class="swatches" id="swatches"></span> <span id="palette-name">Nebula</span>
+    </button>
+    <button id="btn-auto" class="active" title="Auto-animación cuando estás idle">Auto</button>
+    <button id="btn-clear" title="Limpiar (C)">Clear</button>
+  </nav>
+
+  <div class="hint">mueve el ratón / arrastra para pintar el fluido</div>
+
+  <div id="error" class="error hidden">
+    <h2>GPU no disponible</h2>
+    <p id="error-msg">Tu navegador no soporta WebGL2 con render a texturas float.</p>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
