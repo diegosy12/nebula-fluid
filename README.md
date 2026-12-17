@@ -4,6 +4,8 @@ Real-time fluid simulation that runs entirely on the GPU with WebGL2 fragment sh
 
 There is no video, no CSS trickery: every frame the page solves the incompressible Navier-Stokes equations on the GPU using semi-Lagrangian advection, vorticity confinement and a Jacobi-iterated pressure projection, ping-ponging between half-float framebuffers.
 
+**Live demo:** [diegosy12.github.io/nebula-fluid](https://diegosy12.github.io/nebula-fluid/)
+
 ![screenshot](screenshot.png)
 
 ## Running it
